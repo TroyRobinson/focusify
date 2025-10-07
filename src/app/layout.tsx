@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Create Instant App',
-  description: 'Instant DB Starter App',
+  title: 'Focusify',
+  description: 'Spotify playlists and playback demo',
 };
 
 export default function RootLayout({
