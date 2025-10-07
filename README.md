@@ -1,4 +1,5 @@
-# Welcome to your InstantDB NextJS app 👋
+# Focusify
+A simple Spotify UI with your playlists (after you log in). You must set up a developer account and get keys.
 
 This is a NextJS project scaffolded with create-instant-app.
 
@@ -11,5 +12,3 @@ To push schema changes:
 To pull schema changes:
 `npx instant-cli pull`
 
-
-Got any feedback or questions? Join our [Discord](https://discord.gg/hgVf9R6SBm)
